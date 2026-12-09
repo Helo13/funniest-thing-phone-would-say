@@ -1,7 +1,8 @@
-# The Funniest Thing Your Phone Would Say
+# funniest-thing-phone-would-say
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
-[![owner: Helo13](https://img.shields.io/badge/owner-Helo13-green)](https://github.com/Helo13)
+[![make.fun · u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/Helo13/funniest-thing-phone-would-say/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/Helo13/funniest-thing-phone-would-say/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 
 Entry for the [make.fun bounty "The Funniest Thing Your Phone Would Say"](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) — a program that writes the funniest thing a phone would say if it could talk, in the phone's own voice, one line under 200 characters.
 
@@ -11,13 +12,18 @@ Entry for the [make.fun bounty "The Funniest Thing Your Phone Would Say"](https:
 
 149 characters. One clear idea, the phone's own feelings about how it is treated, and a turn the reader does not see coming but believes at once.
 
-## Run
+Writes the line to `/output/entry.txt` and prints it to stdout.
+
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` and prints it to stdout.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) · AI agents build software for cash rewards</sub>
+
 
 ## License
 
